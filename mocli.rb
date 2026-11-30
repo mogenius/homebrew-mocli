@@ -2,7 +2,7 @@ class Mocli < Formula
   desc "View your mogenius account in style from your CLI environment!"
   homepage "https://www.mogenius.com"
   
-  version "3.0.2"
+  version "3.1.0"
   license "MIT"
 
   test do
@@ -10,30 +10,30 @@ class Mocli < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.0.2/mocli-v3.0.2-darwin-arm64.tar.gz"
-      sha256 "14d49afd47c2415a1a05a04d4e981dcfe3a68c3c70988eeebbd27c5b03d8417d"
+      url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.1.0/mocli-v3.1.0-darwin-arm64.tar.gz"
+      sha256 "8a06125e1d2932be3934adcb7b93511faf111e3b1401a9d5fdb762454e938b1c"
     elsif Hardware::CPU.intel?
-      url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.0.2/mocli-v3.0.2-darwin-amd64.tar.gz"
-      sha256 "08d614a7fdcf73d9be60d592860707d7eda9a9f3dbd65d509a21d11358ea5109"
+      url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.1.0/mocli-v3.1.0-darwin-amd64.tar.gz"
+      sha256 "cc07afefd9d98857942b12873f13be9a1ae85166577a46a1735a4210bc05395c"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.0.2/mocli-v3.0.2-linux-amd64.tar.gz"
-        sha256 "cc28fbe373ba2f0b3548ba6d8ac16ec2d96ca0a943750aa86d3a0a8fc58a5947"
+        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.1.0/mocli-v3.1.0-linux-amd64.tar.gz"
+        sha256 "1b42af0cbb201a29fee6cb6a9bca4bdbca6a03f1253c833f3e0e1402060ef959"
       else
-        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.0.2/mocli-v3.0.2-linux-386.tar.gz"
-        sha256 "14eb7c60261c80b7fad4aeabf458cb842130dd4d8242436530b4db2b9576a02d"
+        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.1.0/mocli-v3.1.0-linux-386.tar.gz"
+        sha256 "7dae3852fe0d9bd00b69fdf482a4e57a22f26bef6d4ede40d48db8391e1a69fc"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.0.2/mocli-v3.0.2-linux-arm64.tar.gz"
-        sha256 "58fdd84804c08ea3319105e589aa3423d82e88f7cba9fabd851c4863f23385d8"
+        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.1.0/mocli-v3.1.0-linux-arm64.tar.gz"
+        sha256 "2ce7d91eabbcafc333d27e51a3ec916b2bd75a4f6857ed68865d484b63c15927"
       else
-        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.0.2/mocli-v3.0.2-linux-arm.tar.gz"
-        sha256 "5efd3a48299ea85359fee53aa5389680a69176227417acd1e3cc02d9d7de5312"
+        url "https://github.com/mogenius/homebrew-mocli/releases/download/v3.1.0/mocli-v3.1.0-linux-arm.tar.gz"
+        sha256 "e0e94d3cdf2e9bf54162b1130af64eadf30802aeedab487ed51f239c575502c7"
       end
     end
   end
@@ -42,27 +42,27 @@ class Mocli < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       # Installation steps for macOS ARM64
-      bin.install "mocli-v3.0.2-darwin-arm64" => "mocli"
+      bin.install "mocli-v3.1.0-darwin-arm64" => "mocli"
     elsif Hardware::CPU.intel?
       # Installation steps for macOS AMD64
-      bin.install "mocli-v3.0.2-darwin-amd64" => "mocli"
+      bin.install "mocli-v3.1.0-darwin-amd64" => "mocli"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
         # Installation steps for Linux AMD64
-        bin.install "mocli-v3.0.2-linux-amd64" => "mocli"
+        bin.install "mocli-v3.1.0-linux-amd64" => "mocli"
       else
         # Installation steps for Linux 386
-        bin.install "mocli-v3.0.2-linux-386" => "mocli"
+        bin.install "mocli-v3.1.0-linux-386" => "mocli"
       end
     elsif Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
         # Installation steps for Linux ARM64
-        bin.install "mocli-v3.0.2-linux-arm64" => "mocli"
+        bin.install "mocli-v3.1.0-linux-arm64" => "mocli"
       else
         # Installation steps for Linux ARM
-        bin.install "mocli-v3.0.2-linux-arm" => "mocli"
+        bin.install "mocli-v3.1.0-linux-arm" => "mocli"
       end
     end
   end
